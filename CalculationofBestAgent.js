@@ -61,8 +61,8 @@ function calculateBestAgent(stats) {
 }
 
 
-module.exports = {
-    calculateBestAgent,
-    WEIGHTS
-};
+// module.exports = {
+//     calculateBestAgent,
+//     WEIGHTS
+// };
 
