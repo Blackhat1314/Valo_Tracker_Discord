@@ -1,4 +1,8 @@
-import fetch from "node-fetch"; // npm install node-fetch
+import fetch from "node-fetch"; 
+import 'dotenv/config';
+
+
+// npm install node-fetch
 // import { calculateBestAgent } from "./CalculationofBestAgent.js";
 
 
@@ -28,7 +32,8 @@ function normalizeActName(name) {
 export async function getPlayerRank(playerName, tag) {
   try {
     const encodedName = encodeURIComponent(`${playerName}#${tag}`);
-    const url = `https://api.tracker.gg/api/v2/valorant/standard/profile/riot/${encodedName}`;
+    const url = `${process.env.API_BASE_URL}/${encodedName}`;
+
 
     const res = await fetch(url, {
       headers: {
